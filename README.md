@@ -38,3 +38,6 @@ $ python main.py --mode test_TPN
 ```bash
 $ python main.py --mode test_text2colors
 ```
+
+
+> Being revived on [Halfbuilt](https://halfbuilt.solomon.wtf) — staked €5 to ship by Dec 5.
